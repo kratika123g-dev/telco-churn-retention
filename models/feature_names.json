@@ -1,0 +1,34 @@
+{
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "AvgMonthlyCharge",
+    "ChargeRatio",
+    "HighMonthlyCharge",
+    "StreamingServices",
+    "SupportServicesCount",
+    "ContractOrdinal",
+    "HasInternet"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "TenureGroup"
+  ],
+  "best_model": "logistic_regression"
+}
